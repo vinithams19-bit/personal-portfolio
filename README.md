@@ -27,5 +27,9 @@ This is my personal portfolio website, created using HTML, CSS, and JavaScript.
 - GitHub: https://github.com/vinithams19-bit
 - LinkedIn: https://www.linkedin.com/in/vinitha-m-s-0ba187396
 
+## Live website link
+   https://vinithams19-bit.github.io/personal-portfolio/
+
+
 ## Purpose
 This portfolio showcases my education, technical skills, projects, and contact information.
