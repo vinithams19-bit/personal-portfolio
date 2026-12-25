@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+#home {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#home h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    margin: 15px;
+}
+
+#home a {
+    background: #60a5fa;
+    color: #172554;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+section h2 {
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+#home h2 {
+    color: white;
+}
+
+#education, #projects {
+    background: #eaf1ff;
+}
+
+#skills {
+    background: white;
+}
+
+#contact {
+    background: #eaf1ff;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
